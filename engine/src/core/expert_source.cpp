@@ -56,6 +56,7 @@
 #include <sstream>
 #include <limits>
 #include <map>
+#include <set>
 #include <memory>
 #include <mutex>
 #include <thread>
@@ -6061,6 +6062,12 @@ void expert_pool_dispatch_multi(ExpertDispatch& d, const float* x_f, const int32
         // STRATA_PCIE_BALANCE (opt-in, #1548): the count comes from the measured CPU and GPU costs instead of the share
         const bool pcie_ok = (d.pcie_num > 0 || d.pcie_model.on) && d.src->pcie_layer(d.layers);
         int m = pcie_ok ? d.pcie_model.pick(nmiss, (nmiss * d.pcie_num) >> 8) : 0;
+        if (nmiss > 0 && d.pcie_num > 0 && !pcie_ok) {   // diag: why misses stay on the CPU
+            static std::set<int64_t> diag_no_pcie_layer;
+            if (diag_no_pcie_layer.insert(d.layers).second)
+                std::fprintf(stderr, "strata diag: layer %lld has %d misses but is not PCIe-capable (the tier holds no blob of it); pcie_num %d\n",
+                             (long long) d.layers, nmiss, d.pcie_num);
+        }
         // STRATA_PCIE_MIN1 (opt-in): the share rounds to 0 for 1-2 misses per layer, so the PCIe lane idles on the typical
         // decode step; with >= 2 misses give it at least one (the last in routing order).  It only flies if its blob is
         // pinned (the fetch below checks), else it stays a CPU miss exactly as before.  Read once.
@@ -6142,6 +6149,11 @@ void expert_pool_dispatch_multi(ExpertDispatch& d, const float* x_f, const int32
                                 dma_src[fetches] = src;
                                 pcie_i0[fetches] = i0;
                                 ++fetches;
+                            } else {   // diag: a PCIe candidate whose blob the tier does not pin
+                                static std::set<std::pair<int64_t, int64_t>> diag_unpinned_fs;
+                                if (diag_unpinned_fs.insert({d.layers, (int64_t) e}).second)
+                                    std::fprintf(stderr, "strata diag: unpinned PCIe candidate (fs): layer %lld expert %lld; pcie_num %d\n",
+                                                 (long long) d.layers, (long long) e, d.pcie_num);
                             }
                         }
                         ++miss_rank;
@@ -6154,6 +6166,11 @@ void expert_pool_dispatch_multi(ExpertDispatch& d, const float* x_f, const int32
                             dma_src[fetches] = src;
                             pcie_i0[fetches] = i0;
                             ++fetches;
+                        } else {   // diag: a PCIe candidate whose blob the tier does not pin
+                            static std::set<std::pair<int64_t, int64_t>> diag_unpinned;
+                            if (diag_unpinned.insert({d.layers, (int64_t) e}).second)
+                                std::fprintf(stderr, "strata diag: unpinned PCIe candidate: layer %lld expert %lld; pcie_num %d, tier_host %d\n",
+                                             (long long) d.layers, (long long) e, d.pcie_num, d.src != nullptr && d.src->pcie_pinned(d.layers, e) ? 1 : 0);
                         }
                     }
                     ++miss_rank;
@@ -8254,7 +8271,10 @@ bool Q4sExpertSource::evict_skipped(int64_t layer, int64_t expert) const {
     // be read from the drive by the CPU pool (32 GB PC emulation, Balanced v3, 12 GB card: decode 30.6 / 28.8 tok/s with the swaps,
     // 79.4 / 110.5 with --adapt-swaps 0).  The swaps then exchange tier-held experts only.  STRATA_Q4S_SWAP_FILE=1 keeps every victim.
     static const bool keep_all = [] { const char* v = std::getenv("STRATA_Q4S_SWAP_FILE"); return v != nullptr && v[0] == '1'; }();
-    if (keep_all || !tier_tight_ || tier_host_ == nullptr || layer < 0 || layer >= n_layers_ || expert < 0 || expert >= n_expert_) return false;
+    // Local (2026-12): the tier restriction stands with or without RAM pressure - an evicted expert the
+    // tier does not pin cannot take the PCIe share (pcie_pinned false), so it returns as a ~25 ms CPU-pool
+    // miss on every routing; tier-held victims always come back over the link (~0.2 ms) instead.
+    if (keep_all || tier_host_ == nullptr || layer < 0 || layer >= n_layers_ || expert < 0 || expert >= n_expert_) return false;
     return tier_off_[(size_t) layer * (size_t) n_expert_ + (size_t) expert] < 0;
 }
 
