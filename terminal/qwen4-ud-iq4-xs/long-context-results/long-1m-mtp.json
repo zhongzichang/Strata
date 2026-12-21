@@ -1,0 +1,19 @@
+{
+  "label": "1M-mtp",
+  "wall_s": 320.6398010640405,
+  "prompt_tokens": 909126,
+  "content": "OK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 909156,
+    "prompt_ms": 319569.8,
+    "prompt_per_token_ms": 0.352,
+    "prompt_per_second": 2844.9,
+    "predicted_n": 2,
+    "predicted_ms": 119.1,
+    "predicted_per_token_ms": 59.55,
+    "predicted_per_second": 16.8,
+    "draft_n": 2,
+    "draft_n_accepted": 0
+  }
+}

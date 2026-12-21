@@ -1,0 +1,25 @@
+{
+  "label": "q8-234k",
+  "wall_s": 62.78049002587795,
+  "prompt_tokens": 234719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 145
+  },
+  "content": "### 1. The three secret codes in order of appearance:\n1.  **QZ-7419** (Red door)\n2.  **MK-2853** (Green door)\n3.  **VX-9164** (Gold door)\n\n### 2. Secret code for the blue door:\nblue: not mentioned\n\n### 3. Story:\nElara stood before the heavy iron door, the flashlight in her hand trembling slightly. She knew that getting inside required solving the puzzle of the three distinct locks. First, she approached the red panel and typed **QZ-7419** into the keypad; the mechanism clicked loudly. Next, she moved to the green section, entering **MK-2853** with steady fingers. Finally, the gold lock required the last sequence: **VX-9164**. As the final number was entered, the heavy door swung open, revealing a dusty library filled with ancient books. She had successfully navigated the challenge, proving her wit was sharper than any key. The room was quiet, waiting for her exploration to begin after the long journey.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234742,
+    "prompt_ms": 60122.8,
+    "prompt_per_token_ms": 0.256,
+    "prompt_per_second": 3904.4,
+    "predicted_n": 244,
+    "predicted_ms": 2392.7,
+    "predicted_per_token_ms": 9.806,
+    "predicted_per_second": 102.0,
+    "draft_n": 186,
+    "draft_n_accepted": 123
+  }
+}

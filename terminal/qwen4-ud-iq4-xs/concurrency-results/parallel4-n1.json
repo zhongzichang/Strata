@@ -1,0 +1,19 @@
+{
+  "label": "parallel4-server-n1",
+  "n": 1,
+  "batch_wall": 1.9299349333159626,
+  "total_pred": 128,
+  "aggregate": 66.32347950719449,
+  "results": [
+    {
+      "i": 0,
+      "wall": 1.9293124172836542,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 83.4,
+      "draft_n": 64,
+      "draft_n_accepted": 40,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting each step\u2014nine"
+    }
+  ]
+}

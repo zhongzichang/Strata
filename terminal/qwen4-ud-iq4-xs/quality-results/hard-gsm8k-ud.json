@@ -1,0 +1,548 @@
+{
+  "suite": "gsm8k",
+  "model": "qwen4-35b-a3b-ud-iq4_xs",
+  "passed": 60,
+  "total": 60,
+  "rows": [
+    {
+      "i": 0,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 18,
+      "decode_n": 150,
+      "drafts": "110/92",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 1,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 3,
+      "decode_n": 82,
+      "drafts": "62/49",
+      "detail": "got 3, want 3"
+    },
+    {
+      "i": 2,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 70000,
+      "decode_n": 246,
+      "drafts": "195/157",
+      "detail": "got 70000, want 70000"
+    },
+    {
+      "i": 3,
+      "ok": true,
+      "wall_s": 1.2,
+      "gold": 540,
+      "decode_n": 99,
+      "drafts": "67/62",
+      "detail": "got 540, want 540"
+    },
+    {
+      "i": 4,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 20,
+      "decode_n": 145,
+      "drafts": "101/92",
+      "detail": "got 20, want 20"
+    },
+    {
+      "i": 5,
+      "ok": true,
+      "wall_s": 2.5,
+      "gold": 64,
+      "decode_n": 307,
+      "drafts": "225/194",
+      "detail": "got 64, want 64"
+    },
+    {
+      "i": 6,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 260,
+      "decode_n": 236,
+      "drafts": "166/153",
+      "detail": "got 260, want 260"
+    },
+    {
+      "i": 7,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 160,
+      "decode_n": 195,
+      "drafts": "140/121",
+      "detail": "got 160, want 160"
+    },
+    {
+      "i": 8,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 45,
+      "decode_n": 243,
+      "drafts": "172/153",
+      "detail": "got 45, want 45"
+    },
+    {
+      "i": 9,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 460,
+      "decode_n": 291,
+      "drafts": "212/187",
+      "detail": "got 460, want 460"
+    },
+    {
+      "i": 10,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 366,
+      "decode_n": 154,
+      "drafts": "109/99",
+      "detail": "got 366, want 366"
+    },
+    {
+      "i": 11,
+      "ok": true,
+      "wall_s": 2.6,
+      "gold": 694,
+      "decode_n": 324,
+      "drafts": "232/205",
+      "detail": "got 694, want 694"
+    },
+    {
+      "i": 12,
+      "ok": true,
+      "wall_s": 5.5,
+      "gold": 13,
+      "decode_n": 728,
+      "drafts": "542/426",
+      "detail": "got 13, want 13"
+    },
+    {
+      "i": 13,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 18,
+      "decode_n": 257,
+      "drafts": "182/161",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 14,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 60,
+      "decode_n": 174,
+      "drafts": "122/112",
+      "detail": "got 60, want 60"
+    },
+    {
+      "i": 15,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 125,
+      "decode_n": 160,
+      "drafts": "127/95",
+      "detail": "got 125, want 125"
+    },
+    {
+      "i": 16,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 230,
+      "decode_n": 198,
+      "drafts": "140/123",
+      "detail": "got 230, want 230"
+    },
+    {
+      "i": 17,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 57500,
+      "decode_n": 184,
+      "drafts": "125/118",
+      "detail": "got 57500, want 57500"
+    },
+    {
+      "i": 18,
+      "ok": true,
+      "wall_s": 1.4,
+      "gold": 7,
+      "decode_n": 122,
+      "drafts": "95/72",
+      "detail": "got 7, want 7"
+    },
+    {
+      "i": 19,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 6,
+      "decode_n": 245,
+      "drafts": "178/155",
+      "detail": "got 6, want 6"
+    },
+    {
+      "i": 20,
+      "ok": true,
+      "wall_s": 2.8,
+      "gold": 15,
+      "decode_n": 345,
+      "drafts": "249/217",
+      "detail": "got 15, want 15"
+    },
+    {
+      "i": 21,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 14,
+      "decode_n": 156,
+      "drafts": "112/98",
+      "detail": "got 14, want 14"
+    },
+    {
+      "i": 22,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 7,
+      "decode_n": 182,
+      "drafts": "128/116",
+      "detail": "got 7, want 7"
+    },
+    {
+      "i": 23,
+      "ok": true,
+      "wall_s": 1.2,
+      "gold": 8,
+      "decode_n": 94,
+      "drafts": "72/55",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 24,
+      "ok": true,
+      "wall_s": 3.4,
+      "gold": 26,
+      "decode_n": 481,
+      "drafts": "344/304",
+      "detail": "got 26, want 26"
+    },
+    {
+      "i": 25,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 2,
+      "decode_n": 239,
+      "drafts": "164/155",
+      "detail": "got 2, want 2"
+    },
+    {
+      "i": 26,
+      "ok": true,
+      "wall_s": 2.5,
+      "gold": 243,
+      "decode_n": 315,
+      "drafts": "220/205",
+      "detail": "got 243, want 243"
+    },
+    {
+      "i": 27,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 16,
+      "decode_n": 152,
+      "drafts": "106/98",
+      "detail": "got 16, want 16"
+    },
+    {
+      "i": 28,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 25,
+      "decode_n": 107,
+      "drafts": "78/66",
+      "detail": "got 25, want 25"
+    },
+    {
+      "i": 29,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 104,
+      "decode_n": 173,
+      "drafts": "122/110",
+      "detail": "got 104, want 104"
+    },
+    {
+      "i": 30,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 109,
+      "decode_n": 167,
+      "drafts": "115/108",
+      "detail": "got 109, want 109"
+    },
+    {
+      "i": 31,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 80,
+      "decode_n": 143,
+      "drafts": "98/93",
+      "detail": "got 80, want 80"
+    },
+    {
+      "i": 32,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 35,
+      "decode_n": 84,
+      "drafts": "60/52",
+      "detail": "got 35, want 35"
+    },
+    {
+      "i": 33,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 70,
+      "decode_n": 171,
+      "drafts": "119/107",
+      "detail": "got 70, want 70"
+    },
+    {
+      "i": 34,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 23,
+      "decode_n": 218,
+      "drafts": "153/139",
+      "detail": "got 23, want 23"
+    },
+    {
+      "i": 35,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 9,
+      "decode_n": 91,
+      "drafts": "63/58",
+      "detail": "got 9, want 9"
+    },
+    {
+      "i": 36,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 75,
+      "decode_n": 187,
+      "drafts": "131/117",
+      "detail": "got 75, want 75"
+    },
+    {
+      "i": 37,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 2,
+      "decode_n": 197,
+      "drafts": "139/126",
+      "detail": "got 2, want 2"
+    },
+    {
+      "i": 38,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 10,
+      "decode_n": 114,
+      "drafts": "78/70",
+      "detail": "got 10, want 10"
+    },
+    {
+      "i": 39,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 18,
+      "decode_n": 220,
+      "drafts": "157/138",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 40,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 8,
+      "decode_n": 134,
+      "drafts": "95/84",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 41,
+      "ok": true,
+      "wall_s": 2.8,
+      "gold": 200,
+      "decode_n": 304,
+      "drafts": "228/181",
+      "detail": "got 200, want 200"
+    },
+    {
+      "i": 42,
+      "ok": true,
+      "wall_s": 1.4,
+      "gold": 26,
+      "decode_n": 106,
+      "drafts": "78/66",
+      "detail": "got 26, want 26"
+    },
+    {
+      "i": 43,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 48,
+      "decode_n": 286,
+      "drafts": "205/178",
+      "detail": "got 48, want 48"
+    },
+    {
+      "i": 44,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 20,
+      "decode_n": 211,
+      "drafts": "146/136",
+      "detail": "got 20, want 20"
+    },
+    {
+      "i": 45,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 104,
+      "decode_n": 172,
+      "drafts": "116/110",
+      "detail": "got 104, want 104"
+    },
+    {
+      "i": 46,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 163,
+      "decode_n": 184,
+      "drafts": "131/115",
+      "detail": "got 163, want 163"
+    },
+    {
+      "i": 47,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 800,
+      "decode_n": 170,
+      "drafts": "120/109",
+      "detail": "got 800, want 800"
+    },
+    {
+      "i": 48,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 8,
+      "decode_n": 76,
+      "drafts": "56/46",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 49,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 30,
+      "decode_n": 227,
+      "drafts": "153/146",
+      "detail": "got 30, want 30"
+    },
+    {
+      "i": 50,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 294,
+      "decode_n": 283,
+      "drafts": "203/180",
+      "detail": "got 294, want 294"
+    },
+    {
+      "i": 51,
+      "ok": true,
+      "wall_s": 1.4,
+      "gold": 5,
+      "decode_n": 126,
+      "drafts": "93/77",
+      "detail": "got 5, want 5"
+    },
+    {
+      "i": 52,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 15,
+      "decode_n": 198,
+      "drafts": "145/123",
+      "detail": "got 15, want 15"
+    },
+    {
+      "i": 53,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 40,
+      "decode_n": 168,
+      "drafts": "122/105",
+      "detail": "got 40, want 40"
+    },
+    {
+      "i": 54,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 40,
+      "decode_n": 210,
+      "drafts": "153/129",
+      "detail": "got 40, want 40"
+    },
+    {
+      "i": 55,
+      "ok": true,
+      "wall_s": 1.4,
+      "gold": 14,
+      "decode_n": 109,
+      "drafts": "76/70",
+      "detail": "got 14, want 14"
+    },
+    {
+      "i": 56,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 3,
+      "decode_n": 154,
+      "drafts": "111/94",
+      "detail": "got 3, want 3"
+    },
+    {
+      "i": 57,
+      "ok": true,
+      "wall_s": 2.9,
+      "gold": 83,
+      "decode_n": 376,
+      "drafts": "271/235",
+      "detail": "got 83, want 83"
+    },
+    {
+      "i": 58,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 57,
+      "decode_n": 171,
+      "drafts": "126/107",
+      "detail": "got 57, want 57"
+    },
+    {
+      "i": 59,
+      "ok": true,
+      "wall_s": 1.0,
+      "gold": 187,
+      "decode_n": 66,
+      "drafts": "48/40",
+      "detail": "got 187, want 187"
+    }
+  ]
+}

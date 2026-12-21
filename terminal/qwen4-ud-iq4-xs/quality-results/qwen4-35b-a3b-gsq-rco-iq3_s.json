@@ -1,0 +1,67 @@
+{
+  "model": "qwen4-35b-a3b-gsq-rco-iq3_s",
+  "passed": 6,
+  "total": 6,
+  "rows": [
+    {
+      "task": "code_lru",
+      "ok": true,
+      "wall_s": 2.3,
+      "decode_n": 265,
+      "decode_tps": 170.2,
+      "drafts": "186/166",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python from collections import OrderedDict   class LRUCache:     def __init__(self, capacity: int):         self.capacity = capacity         self.cache = Ord"
+    },
+    {
+      "task": "code_minwindow",
+      "ok": true,
+      "wall_s": 3.2,
+      "decode_n": 418,
+      "decode_tps": 163.6,
+      "drafts": "324/253",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python def min_window_substring(s: str, t: str) -> str:     from collections import Counter      if not s or not t or len(t) > len(s):         return \"\"     "
+    },
+    {
+      "task": "code_minstack",
+      "ok": true,
+      "wall_s": 3.1,
+      "decode_n": 438,
+      "decode_tps": 168.8,
+      "drafts": "320/269",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python class MinStack:     \"\"\"Stack that supports push, pop, top, and get_min in O(1) average time.\"\"\"      def __init__(self):         self._stack = []     "
+    },
+    {
+      "task": "sql_queries",
+      "ok": true,
+      "wall_s": 1.7,
+      "decode_n": 159,
+      "decode_tps": 182.0,
+      "drafts": "110/103",
+      "detail": "Q1=ok Q2=ok Q3=ok",
+      "answer_head": "```sql -- Q1 SELECT c.name, SUM(o.amount) AS total_amount FROM customers c JOIN orders o ON o.customer_id = c.id GROUP BY c.id, c.name HAVING COUNT(o.id) >= 2 O"
+    },
+    {
+      "task": "math_exact",
+      "ok": true,
+      "wall_s": 3.2,
+      "decode_n": 466,
+      "decode_tps": 173.1,
+      "drafts": "339/293",
+      "detail": "got 401, want 401",
+      "answer_head": "# Finding Integers Divisible by 3 or 5 but NOT by 15  ## Setting Up the Problem  I need to count integers from 1 to 1000 that are divisible by 3 or 5, but **not"
+    },
+    {
+      "task": "schedule_json",
+      "ok": true,
+      "wall_s": 1.8,
+      "decode_n": 206,
+      "decode_tps": 175.7,
+      "drafts": "145/130",
+      "detail": "order=['C', 'A', 'B', 'D', 'E'] checks=[True, True, True, True, True]",
+      "answer_head": "Looking at the constraints:  1. **C is first** → position 1 = C 2. **A immediately before B** → A,B must be consecutive 3. **D starts after B ends** → D comes a"
+    }
+  ]
+}

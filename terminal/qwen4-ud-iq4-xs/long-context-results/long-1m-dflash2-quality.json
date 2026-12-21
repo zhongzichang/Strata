@@ -1,0 +1,25 @@
+{
+  "label": "1M-dflash2-quality",
+  "wall_s": 326.01776895998046,
+  "prompt_tokens": 909267,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 133
+  },
+  "content": "1. **QZ-7419** (red door), **MK-2853** (green door), **VX-9164** (gold door)\n\n2. blue: not mentioned\n\n3. Every night, Mara slipped through the red door using code QZ-7419, descending into the facility's lower levels. The green door stood next, guarded by MK-2853, which she'd memorized from a margin note months ago. Beyond it lay a narrow corridor ending at the gold door\u2014VX-9164. She'd never cracked that one. Tonight, however, a blue door appeared where none had existed before, humming softly. Curious, she approached. It opened without a code. Inside sat a desk, a chair, and a single sheet of paper reading: \"Congratulations. You found the room that doesn't need a key.\" Mara smiled, finally understanding that the real secret wasn't any code at all\u2014it was knowing which doors to stop trying to force.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 909290,
+    "prompt_ms": 321803.3,
+    "prompt_per_token_ms": 0.354,
+    "prompt_per_second": 2825.6,
+    "predicted_n": 217,
+    "predicted_ms": 3285.8,
+    "predicted_per_token_ms": 15.142,
+    "predicted_per_second": 66.0,
+    "draft_n": 94,
+    "draft_n_accepted": 68
+  }
+}

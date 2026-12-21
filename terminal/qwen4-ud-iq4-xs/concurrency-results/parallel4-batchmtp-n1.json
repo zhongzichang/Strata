@@ -1,0 +1,19 @@
+{
+  "label": "parallel4-batchmtp-n1",
+  "n": 1,
+  "batch_wall": 1.4389059050008655,
+  "total_pred": 128,
+  "aggregate": 88.9564769698565,
+  "results": [
+    {
+      "i": 0,
+      "wall": 1.4383949688635767,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 92.3,
+      "draft_n": 59,
+      "draft_n_accepted": 41,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting each step\u2014nine"
+    }
+  ]
+}

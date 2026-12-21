@@ -1,0 +1,608 @@
+{
+  "suite": "gsm8k",
+  "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+  "passed": 60,
+  "total": 60,
+  "rows": [
+    {
+      "i": 0,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 18,
+      "decode_n": 210,
+      "drafts": "162/125",
+      "sha": "0f7af10dd09796cc",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 1,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 3,
+      "decode_n": 185,
+      "drafts": "139/114",
+      "sha": "28ebe33e36cebde3",
+      "detail": "got 3, want 3"
+    },
+    {
+      "i": 2,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 70000,
+      "decode_n": 212,
+      "drafts": "163/131",
+      "sha": "3c34b94a85ff0d5f",
+      "detail": "got 70000, want 70000"
+    },
+    {
+      "i": 3,
+      "ok": true,
+      "wall_s": 1.2,
+      "gold": 540,
+      "decode_n": 112,
+      "drafts": "80/71",
+      "sha": "1ea7342893909260",
+      "detail": "got 540, want 540"
+    },
+    {
+      "i": 4,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 20,
+      "decode_n": 165,
+      "drafts": "120/101",
+      "sha": "aea2f7ef6df1002b",
+      "detail": "got 20, want 20"
+    },
+    {
+      "i": 5,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 64,
+      "decode_n": 245,
+      "drafts": "181/145",
+      "sha": "7bc0bc57e3919537",
+      "detail": "got 64, want 64"
+    },
+    {
+      "i": 6,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 260,
+      "decode_n": 117,
+      "drafts": "87/73",
+      "sha": "0a13abdce39f4bf7",
+      "detail": "got 260, want 260"
+    },
+    {
+      "i": 7,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 160,
+      "decode_n": 198,
+      "drafts": "136/123",
+      "sha": "052114d1bb4bace4",
+      "detail": "got 160, want 160"
+    },
+    {
+      "i": 8,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 45,
+      "decode_n": 243,
+      "drafts": "174/150",
+      "sha": "f20a75c1f9431672",
+      "detail": "got 45, want 45"
+    },
+    {
+      "i": 9,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 460,
+      "decode_n": 176,
+      "drafts": "119/113",
+      "sha": "4fa8a6e0997381a3",
+      "detail": "got 460, want 460"
+    },
+    {
+      "i": 10,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 366,
+      "decode_n": 90,
+      "drafts": "62/56",
+      "sha": "537e981fdbaa7b67",
+      "detail": "got 366, want 366"
+    },
+    {
+      "i": 11,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 694,
+      "decode_n": 281,
+      "drafts": "190/182",
+      "sha": "b4855e37a889be54",
+      "detail": "got 694, want 694"
+    },
+    {
+      "i": 12,
+      "ok": true,
+      "wall_s": 3.2,
+      "gold": 13,
+      "decode_n": 426,
+      "drafts": "317/256",
+      "sha": "af61f47516240d4e",
+      "detail": "got 13, want 13"
+    },
+    {
+      "i": 13,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 18,
+      "decode_n": 249,
+      "drafts": "180/156",
+      "sha": "962b75aad2c65cab",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 14,
+      "ok": true,
+      "wall_s": 2.3,
+      "gold": 60,
+      "decode_n": 293,
+      "drafts": "216/187",
+      "sha": "5e29333ef3479ce9",
+      "detail": "got 60, want 60"
+    },
+    {
+      "i": 15,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 125,
+      "decode_n": 241,
+      "drafts": "170/152",
+      "sha": "4c37fa6197262d15",
+      "detail": "got 125, want 125"
+    },
+    {
+      "i": 16,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 230,
+      "decode_n": 154,
+      "drafts": "107/95",
+      "sha": "bd41d9a49c3fb3fa",
+      "detail": "got 230, want 230"
+    },
+    {
+      "i": 17,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 57500,
+      "decode_n": 243,
+      "drafts": "172/152",
+      "sha": "31af5dbdc2d3d388",
+      "detail": "got 57500, want 57500"
+    },
+    {
+      "i": 18,
+      "ok": true,
+      "wall_s": 1.9,
+      "gold": 7,
+      "decode_n": 220,
+      "drafts": "159/135",
+      "sha": "a8133b91b2cc417e",
+      "detail": "got 7, want 7"
+    },
+    {
+      "i": 19,
+      "ok": true,
+      "wall_s": 3.2,
+      "gold": 6,
+      "decode_n": 463,
+      "drafts": "325/294",
+      "sha": "80c40296baacbdcb",
+      "detail": "got 6, want 6"
+    },
+    {
+      "i": 20,
+      "ok": true,
+      "wall_s": 2.5,
+      "gold": 15,
+      "decode_n": 332,
+      "drafts": "230/213",
+      "sha": "c51180b80ab2fb11",
+      "detail": "got 15, want 15"
+    },
+    {
+      "i": 21,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 14,
+      "decode_n": 197,
+      "drafts": "140/124",
+      "sha": "8cb52b35c2e6b14a",
+      "detail": "got 14, want 14"
+    },
+    {
+      "i": 22,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 7,
+      "decode_n": 79,
+      "drafts": "56/49",
+      "sha": "a49bb7d37c1dd131",
+      "detail": "got 7, want 7"
+    },
+    {
+      "i": 23,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 8,
+      "decode_n": 74,
+      "drafts": "57/43",
+      "sha": "c662a3abb49721bb",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 24,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 26,
+      "decode_n": 161,
+      "drafts": "116/101",
+      "sha": "9b950b1238abd029",
+      "detail": "got 26, want 26"
+    },
+    {
+      "i": 25,
+      "ok": true,
+      "wall_s": 2.6,
+      "gold": 2,
+      "decode_n": 351,
+      "drafts": "249/223",
+      "sha": "40203a12b6713f63",
+      "detail": "got 2, want 2"
+    },
+    {
+      "i": 26,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 243,
+      "decode_n": 296,
+      "drafts": "203/192",
+      "sha": "da544302a74931e0",
+      "detail": "got 243, want 243"
+    },
+    {
+      "i": 27,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 16,
+      "decode_n": 250,
+      "drafts": "179/158",
+      "sha": "f9ceb10c6d77b32a",
+      "detail": "got 16, want 16"
+    },
+    {
+      "i": 28,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 25,
+      "decode_n": 171,
+      "drafts": "127/103",
+      "sha": "e21e006f3668994c",
+      "detail": "got 25, want 25"
+    },
+    {
+      "i": 29,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 104,
+      "decode_n": 176,
+      "drafts": "123/108",
+      "sha": "9607fbb8a5253910",
+      "detail": "got 104, want 104"
+    },
+    {
+      "i": 30,
+      "ok": true,
+      "wall_s": 2.2,
+      "gold": 109,
+      "decode_n": 286,
+      "drafts": "204/181",
+      "sha": "a9b23c3591f5720d",
+      "detail": "got 109, want 109"
+    },
+    {
+      "i": 31,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 80,
+      "decode_n": 306,
+      "drafts": "221/191",
+      "sha": "03fd42a0294c8763",
+      "detail": "got 80, want 80"
+    },
+    {
+      "i": 32,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 35,
+      "decode_n": 119,
+      "drafts": "83/74",
+      "sha": "42a343622286dbbf",
+      "detail": "got 35, want 35"
+    },
+    {
+      "i": 33,
+      "ok": true,
+      "wall_s": 2.6,
+      "gold": 70,
+      "decode_n": 360,
+      "drafts": "251/229",
+      "sha": "629b7435e629c288",
+      "detail": "got 70, want 70"
+    },
+    {
+      "i": 34,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 23,
+      "decode_n": 225,
+      "drafts": "154/145",
+      "sha": "5046faf74fec68d9",
+      "detail": "got 23, want 23"
+    },
+    {
+      "i": 35,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 9,
+      "decode_n": 191,
+      "drafts": "133/121",
+      "sha": "5a31e6d641e53166",
+      "detail": "got 9, want 9"
+    },
+    {
+      "i": 36,
+      "ok": true,
+      "wall_s": 2.0,
+      "gold": 75,
+      "decode_n": 246,
+      "drafts": "174/156",
+      "sha": "efa6cf72025b1dd4",
+      "detail": "got 75, want 75"
+    },
+    {
+      "i": 37,
+      "ok": true,
+      "wall_s": 1.8,
+      "gold": 2,
+      "decode_n": 196,
+      "drafts": "136/121",
+      "sha": "388c28633ee32231",
+      "detail": "got 2, want 2"
+    },
+    {
+      "i": 38,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 10,
+      "decode_n": 163,
+      "drafts": "123/100",
+      "sha": "385af0bf946302f4",
+      "detail": "got 10, want 10"
+    },
+    {
+      "i": 39,
+      "ok": true,
+      "wall_s": 4.1,
+      "gold": 18,
+      "decode_n": 600,
+      "drafts": "428/373",
+      "sha": "7d9d083604f966e8",
+      "detail": "got 18, want 18"
+    },
+    {
+      "i": 40,
+      "ok": true,
+      "wall_s": 1.1,
+      "gold": 8,
+      "decode_n": 80,
+      "drafts": "58/50",
+      "sha": "abed9a049fed5a2a",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 41,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 200,
+      "decode_n": 279,
+      "drafts": "187/169",
+      "sha": "6af146fef1528475",
+      "detail": "got 200, want 200"
+    },
+    {
+      "i": 42,
+      "ok": true,
+      "wall_s": 1.0,
+      "gold": 26,
+      "decode_n": 54,
+      "drafts": "38/34",
+      "sha": "20a8fcb0a79f0e9c",
+      "detail": "got 26, want 26"
+    },
+    {
+      "i": 43,
+      "ok": true,
+      "wall_s": 2.6,
+      "gold": 48,
+      "decode_n": 344,
+      "drafts": "243/216",
+      "sha": "552d03fd6768fceb",
+      "detail": "got 48, want 48"
+    },
+    {
+      "i": 44,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 20,
+      "decode_n": 326,
+      "drafts": "222/210",
+      "sha": "aa9a4bb79b09e651",
+      "detail": "got 20, want 20"
+    },
+    {
+      "i": 45,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 104,
+      "decode_n": 158,
+      "drafts": "115/99",
+      "sha": "27f1af53cf2a4e2c",
+      "detail": "got 104, want 104"
+    },
+    {
+      "i": 46,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 163,
+      "decode_n": 288,
+      "drafts": "200/178",
+      "sha": "05c8264a3c6ded50",
+      "detail": "got 163, want 163"
+    },
+    {
+      "i": 47,
+      "ok": true,
+      "wall_s": 2.8,
+      "gold": 800,
+      "decode_n": 396,
+      "drafts": "278/257",
+      "sha": "e6383914feb7198a",
+      "detail": "got 800, want 800"
+    },
+    {
+      "i": 48,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 8,
+      "decode_n": 197,
+      "drafts": "144/123",
+      "sha": "d2b41230284eab33",
+      "detail": "got 8, want 8"
+    },
+    {
+      "i": 49,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 30,
+      "decode_n": 177,
+      "drafts": "123/113",
+      "sha": "083a49263abce5ef",
+      "detail": "got 30, want 30"
+    },
+    {
+      "i": 50,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 294,
+      "decode_n": 270,
+      "drafts": "189/170",
+      "sha": "4e104d6287ee33b4",
+      "detail": "got 294, want 294"
+    },
+    {
+      "i": 51,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 5,
+      "decode_n": 175,
+      "drafts": "125/104",
+      "sha": "0c0981a27a4c3eda",
+      "detail": "got 5, want 5"
+    },
+    {
+      "i": 52,
+      "ok": true,
+      "wall_s": 2.4,
+      "gold": 15,
+      "decode_n": 296,
+      "drafts": "216/181",
+      "sha": "86fb9325b4e8a5bf",
+      "detail": "got 15, want 15"
+    },
+    {
+      "i": 53,
+      "ok": true,
+      "wall_s": 1.7,
+      "gold": 40,
+      "decode_n": 169,
+      "drafts": "116/108",
+      "sha": "2ad7eb197afd7e4f",
+      "detail": "got 40, want 40"
+    },
+    {
+      "i": 54,
+      "ok": true,
+      "wall_s": 2.1,
+      "gold": 40,
+      "decode_n": 230,
+      "drafts": "167/143",
+      "sha": "231585e2904222c8",
+      "detail": "got 40, want 40"
+    },
+    {
+      "i": 55,
+      "ok": true,
+      "wall_s": 1.3,
+      "gold": 14,
+      "decode_n": 117,
+      "drafts": "80/75",
+      "sha": "776f7bcea9ed4387",
+      "detail": "got 14, want 14"
+    },
+    {
+      "i": 56,
+      "ok": true,
+      "wall_s": 1.2,
+      "gold": 3,
+      "decode_n": 105,
+      "drafts": "73/64",
+      "sha": "916d26e6b85d4d38",
+      "detail": "got 3, want 3"
+    },
+    {
+      "i": 57,
+      "ok": true,
+      "wall_s": 3.1,
+      "gold": 83,
+      "decode_n": 433,
+      "drafts": "304/275",
+      "sha": "cda8f438587bac52",
+      "detail": "got 83, want 83"
+    },
+    {
+      "i": 58,
+      "ok": true,
+      "wall_s": 1.6,
+      "gold": 57,
+      "decode_n": 166,
+      "drafts": "116/106",
+      "sha": "f2abeee0fa0ecd29",
+      "detail": "got 57, want 57"
+    },
+    {
+      "i": 59,
+      "ok": true,
+      "wall_s": 1.5,
+      "gold": 187,
+      "decode_n": 156,
+      "drafts": "110/100",
+      "sha": "1fddf3ad8723ad5c",
+      "detail": "got 187, want 187"
+    }
+  ]
+}

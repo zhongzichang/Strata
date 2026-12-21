@@ -1,0 +1,89 @@
+{
+  "label": "parallel8-server-n8",
+  "n": 8,
+  "batch_wall": 8.053049409296364,
+  "total_pred": 1024,
+  "aggregate": 127.15680085333938,
+  "results": [
+    {
+      "i": 0,
+      "wall": 8.050286003854126,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 16.7,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting steps the way "
+    },
+    {
+      "i": 1,
+      "wall": 7.947385439183563,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 16.6,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper1 climbed the spiral stairs every evening at dusk, counting steps the way "
+    },
+    {
+      "i": 2,
+      "wall": 8.050728659145534,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 17.4,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper2 climbed the spiral stairs every night at dusk, counting steps the way ot"
+    },
+    {
+      "i": 3,
+      "wall": 8.045949298888445,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 18.8,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper3 had polished the lens every night for forty years, though no one remembe"
+    },
+    {
+      "i": 4,
+      "wall": 8.046962855849415,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 18.1,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "# Keeper4\n\nThe fog rolled in like a held breath. Keeper4 climbed the spiral stai"
+    },
+    {
+      "i": 5,
+      "wall": 8.043853803072125,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 21.4,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "# Keeper5\n\nThe fog rolled in like a held breath. Keeper5 climbed the spiral stai"
+    },
+    {
+      "i": 6,
+      "wall": 8.043174207676202,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 19.6,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper6 had polished the lens every night for forty years, though no one remembe"
+    },
+    {
+      "i": 7,
+      "wall": 8.039302284829319,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 20.5,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper7 had polished the lamp every night for thirty-one years, counting the rot"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "label": "parallel4-batchmtp-n2",
+  "n": 2,
+  "batch_wall": 2.541840119753033,
+  "total_pred": 256,
+  "aggregate": 100.71443833567044,
+  "results": [
+    {
+      "i": 0,
+      "wall": 2.468125034123659,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 53.9,
+      "draft_n": 81,
+      "draft_n_accepted": 45,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting 127 steps by h"
+    },
+    {
+      "i": 1,
+      "wall": 2.540423690341413,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 55.1,
+      "draft_n": 84,
+      "draft_n_accepted": 43,
+      "content": "Keeper1 climbed the spiral stairs each night, counting steps the way other men c"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "task": "chat",
+    "decode_tps": 146.9,
+    "decode_n": 128,
+    "drafts": "91/72",
+    "acc": 79.1,
+    "sha": "e9657b0321b07bfd",
+    "wall_s": 1.04
+  },
+  {
+    "task": "code",
+    "decode_tps": 166.4,
+    "decode_n": 192,
+    "drafts": "139/118",
+    "acc": 84.9,
+    "sha": "fd715bf75a0a8ec5",
+    "wall_s": 1.37
+  },
+  {
+    "task": "sql",
+    "decode_tps": 177.2,
+    "decode_n": 192,
+    "drafts": "134/122",
+    "acc": 91.0,
+    "sha": "16d6c5677cc00e4d",
+    "wall_s": 1.34
+  },
+  {
+    "task": "agent",
+    "decode_tps": 141.6,
+    "decode_n": 192,
+    "drafts": "145/101",
+    "acc": 69.7,
+    "sha": "3dacd537dc0d11d0",
+    "wall_s": 1.62
+  }
+]

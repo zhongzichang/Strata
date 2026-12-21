@@ -1,0 +1,19 @@
+{
+  "label": "512K-dflash2",
+  "wall_s": 128.3600719468668,
+  "prompt_tokens": 454573,
+  "content": "OK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 454603,
+    "prompt_ms": 127827.7,
+    "prompt_per_token_ms": 0.281,
+    "prompt_per_second": 3556.4,
+    "predicted_n": 2,
+    "predicted_ms": 46.4,
+    "predicted_per_token_ms": 23.2,
+    "predicted_per_second": 43.1,
+    "draft_n": 3,
+    "draft_n_accepted": 0
+  }
+}

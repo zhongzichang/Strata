@@ -1,0 +1,25 @@
+{
+  "label": "512K-dflash2-quality",
+  "wall_s": 133.8502055592835,
+  "prompt_tokens": 454719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 154
+  },
+  "content": "1. **QZ-7419** (red door), **MK-2853** (green door), **VX-9164** (gold door)\n\n2. blue: not mentioned\n\n3. **The Locksmith's Last Job**\n\nElena cracked her knuckles and stared at the three doors in the vault corridor. Red, green, gold\u2014each sealed with a digital lock. Her contact had vanished, leaving only margin notes: *QZ-7419*, *MK-2853*, *VX-9164*. She tried the red door first. The panel blinked green. Inside: a single photograph of a woman she'd never met. The green door yielded next, revealing a steel briefcase handcuffed to a pedestal. She snapped it free. The gold door was last. VX-9164. It swung open onto a spiral staircase descending into warm amber light. At the bottom, the woman from the photograph waited. \"You found all three,\" she said. \"Most people stop at one.\" Elena held out the briefcase. The woman smiled, unlocked it, and inside\u2014nothing but a mirror. \"Now you see,\" she whispered, \"the vault was always you.\"",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 454742,
+    "prompt_ms": 130283.2,
+    "prompt_per_token_ms": 0.286,
+    "prompt_per_second": 3490.4,
+    "predicted_n": 263,
+    "predicted_ms": 3089.5,
+    "predicted_per_token_ms": 11.747,
+    "predicted_per_second": 85.1,
+    "draft_n": 140,
+    "draft_n_accepted": 105
+  }
+}

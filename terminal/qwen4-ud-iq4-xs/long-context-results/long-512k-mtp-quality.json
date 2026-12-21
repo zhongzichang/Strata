@@ -1,0 +1,25 @@
+{
+  "label": "512K-mtp-quality",
+  "wall_s": 133.88449277495965,
+  "prompt_tokens": 454718,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 156
+  },
+  "content": "1. **QZ-7419** (red door), **MK-2853** (green door), **VX-9164** (gold door)\n\n2. blue: not mentioned\n\n3. **The Locksmith's Last Job**\n\nMaren cracked open the red door first, typing QZ-7419 into its rusted keypad. Behind it, a spiral staircase dropped into green-lit darkness. She descended until she reached the green door and entered MK-2853 without hesitation. The room beyond smelled of old paper and cedar. A desk sat centered, holding a single envelope addressed to her. Inside, a note read: *The gold door is the final test. Code VX-9164. You know what waits behind it.* Her hands trembled. She climbed back up, found the narrow corridor she'd missed, and stood before the gold door. She punched in VX-9164. The lock clicked. Light poured out\u2014not from a room, but from a meadow under a violet sky. Maren stepped through and never looked back. The three doors sealed shut behind her, their codes now useless, their secrets finally hers.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 454741,
+    "prompt_ms": 130215.0,
+    "prompt_per_token_ms": 0.286,
+    "prompt_per_second": 3492.2,
+    "predicted_n": 252,
+    "predicted_ms": 3198.4,
+    "predicted_per_token_ms": 12.692,
+    "predicted_per_second": 78.8,
+    "draft_n": 134,
+    "draft_n_accepted": 93
+  }
+}

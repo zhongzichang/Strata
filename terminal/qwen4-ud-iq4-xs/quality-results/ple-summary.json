@@ -1,0 +1,89 @@
+[
+  {
+    "variant": "iq4nl",
+    "speed_tps": [
+      146.3,
+      167.8,
+      176.7,
+      135.6
+    ],
+    "speed_acc": [
+      78.5,
+      91.0,
+      90.4,
+      68.5
+    ],
+    "humaneval": 17,
+    "gsm8k": 60,
+    "long": {
+      "prompt_n": "254606",
+      "prompt_tps": 3965.9,
+      "decode_n": 197,
+      "decode_tps": 91.3,
+      "drafts": "149/93"
+    },
+    "ple_log": [
+      "strata generate: --ple-io ram chosen by the residency policy (the table is 10.7 GiB, the expert arena still to fill 2.8 GiB and 111.0 GiB of RAM is available; STRATA_PLE_AUTO_RAM=0",
+      "strata generate: PLE table locked in RAM (--ple-io ram chosen by the residency policy) in 0.7 s",
+      "strata generate: PLE on, table 160003584 rows of /home/zzc/projs/Niko1221/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-UD-Q4_K_XL-00002-of-00002.gguf"
+    ]
+  },
+  {
+    "variant": "q8",
+    "speed_tps": [
+      146.9,
+      166.4,
+      177.2,
+      141.6
+    ],
+    "speed_acc": [
+      79.1,
+      84.9,
+      91.0,
+      69.7
+    ],
+    "humaneval": 17,
+    "gsm8k": 60,
+    "long": {
+      "prompt_n": "254606",
+      "prompt_tps": 3951.9,
+      "decode_n": 195,
+      "decode_tps": 93.9,
+      "drafts": "150/90"
+    },
+    "ple_log": [
+      "strata generate: --ple-io ram chosen by the residency policy (the table is 20.3 GiB, the expert arena still to fill 2.8 GiB and 110.8 GiB of RAM is available; STRATA_PLE_AUTO_RAM=0",
+      "strata generate: PLE table locked in RAM (--ple-io ram chosen by the residency policy) in 40.5 s",
+      "strata generate: PLE on, table 160003584 rows of /home/zzc/projs/Niko1221/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-UD-Q6_K_XL-00002-of-00002.gguf"
+    ]
+  },
+  {
+    "variant": "bf16",
+    "speed_tps": [
+      148.9,
+      161.0,
+      169.5,
+      134.0
+    ],
+    "speed_acc": [
+      81.8,
+      83.7,
+      90.4,
+      66.0
+    ],
+    "humaneval": 17,
+    "gsm8k": 60,
+    "long": {
+      "prompt_n": "254605",
+      "prompt_tps": 3958.1,
+      "decode_n": 115,
+      "decode_tps": 88.1,
+      "drafts": "88/52"
+    },
+    "ple_log": [
+      "strata generate: --ple-io ram chosen by the residency policy (the table is 38.1 GiB, the expert arena still to fill 2.8 GiB and 110.8 GiB of RAM is available; STRATA_PLE_AUTO_RAM=0",
+      "strata generate: PLE table locked in RAM (--ple-io ram chosen by the residency policy) in 86.4 s",
+      "strata generate: PLE on, table 160003584 rows of /home/zzc/projs/Niko1221/Strata-data/models/qwen4-35b-a3b/Qwen4-35B-A3B-ngram-BF16.gguf"
+    ]
+  }
+]

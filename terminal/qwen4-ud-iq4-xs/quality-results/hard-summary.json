@@ -1,0 +1,17 @@
+[
+  {
+    "label": "ud",
+    "humaneval": "16/40",
+    "gsm8k": "60/60"
+  },
+  {
+    "label": "iq3s",
+    "humaneval": "17/40",
+    "gsm8k": "59/60"
+  },
+  {
+    "label": "iq3xxs",
+    "humaneval": "17/40",
+    "gsm8k": "60/60"
+  }
+]

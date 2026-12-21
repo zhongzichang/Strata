@@ -1,0 +1,29 @@
+{
+  "label": "parallel8-server-n2",
+  "n": 2,
+  "batch_wall": 2.4308405411429703,
+  "total_pred": 256,
+  "aggregate": 105.31336616577488,
+  "results": [
+    {
+      "i": 0,
+      "wall": 2.400544501375407,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 55.0,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting each step\u2014nine"
+    },
+    {
+      "i": 1,
+      "wall": 2.429721489083022,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 56.2,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper1 climbed the spiral stairs each night, counting steps the way other men c"
+    }
+  ]
+}

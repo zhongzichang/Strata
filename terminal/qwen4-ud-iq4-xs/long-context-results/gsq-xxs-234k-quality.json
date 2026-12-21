@@ -1,0 +1,25 @@
+{
+  "label": "gsq-iq3xxs-234k",
+  "wall_s": 62.852410559076816,
+  "prompt_tokens": 234722,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 143
+  },
+  "content": "1. **Three secret codes in order of appearance:**\n   - QZ-7419 (red door)\n   - MK-2853 (green door)\n   - VX-9164 (gold door)\n\n2. **Blue door:** blue: not mentioned\n\n3. **Story:**\n\nMara found three notes tucked into the library book she'd checked out. Each contained a code: QZ-7419, MK-2853, and VX-9164. Curious, she searched her apartment for matching locks. The red door in the basement yielded to QZ-7419, revealing a dusty room filled with her grandmother's letters. Behind it, a green door opened with MK-2853, exposing a narrow staircase descending further. At the bottom, the gold door required VX-9164. It swung open to a hidden garden underground, lit by phosphorescent vines. Mara realized her grandmother had built an entire secret world beneath the house. She stepped inside, wondering how long the earth above had kept these doors\u2014and their codes\u2014hidden from everyone else for decades.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234745,
+    "prompt_ms": 60023.0,
+    "prompt_per_token_ms": 0.256,
+    "prompt_per_second": 3910.9,
+    "predicted_n": 243,
+    "predicted_ms": 2556.2,
+    "predicted_per_token_ms": 10.519,
+    "predicted_per_second": 95.1,
+    "draft_n": 202,
+    "draft_n_accepted": 121
+  }
+}

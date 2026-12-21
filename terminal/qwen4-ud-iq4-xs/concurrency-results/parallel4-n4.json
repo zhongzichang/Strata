@@ -1,0 +1,49 @@
+{
+  "label": "parallel4-server-n4",
+  "n": 4,
+  "batch_wall": 4.248297985643148,
+  "total_pred": 512,
+  "aggregate": 120.51885289833041,
+  "results": [
+    {
+      "i": 0,
+      "wall": 4.184272267855704,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 30.9,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper0 climbed the spiral stairs each evening, counting steps the way other men"
+    },
+    {
+      "i": 1,
+      "wall": 4.246689800173044,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 32.4,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper1 climbed the spiral stairs each night, counting steps the way other men c"
+    },
+    {
+      "i": 2,
+      "wall": 4.24444953398779,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 34.6,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper2 climbed the spiral stairs every night at dusk, counting steps the way ot"
+    },
+    {
+      "i": 3,
+      "wall": 4.242077528964728,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 37.4,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper3 had polished the lamp for forty years when the light finally flickered a"
+    }
+  ]
+}

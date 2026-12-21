@@ -1,0 +1,49 @@
+{
+  "label": "parallel4-batchmtp-n4",
+  "n": 4,
+  "batch_wall": 5.466820986010134,
+  "total_pred": 512,
+  "aggregate": 93.65589275928978,
+  "results": [
+    {
+      "i": 0,
+      "wall": 5.466059047263116,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 30.5,
+      "draft_n": 81,
+      "draft_n_accepted": 46,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting 127 steps by h"
+    },
+    {
+      "i": 1,
+      "wall": 5.384135917760432,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 25.7,
+      "draft_n": 80,
+      "draft_n_accepted": 46,
+      "content": "Keeper1 climbed the spiral stairs every evening at dusk, same as his father befo"
+    },
+    {
+      "i": 2,
+      "wall": 5.4270733231678605,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 27.1,
+      "draft_n": 80,
+      "draft_n_accepted": 47,
+      "content": "# Keeper2\n\nThe lamp had been dark for three days when Mara finally climbed the s"
+    },
+    {
+      "i": 3,
+      "wall": 5.283628822304308,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 29.9,
+      "draft_n": 78,
+      "draft_n_accepted": 49,
+      "content": "Keeper3 climbed the spiral stairs each night, counting steps\u2014ninety-three, alway"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "label": "q3kxl-234k",
+  "wall_s": 63.60926519008353,
+  "prompt_tokens": 234715,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 154
+  },
+  "content": "1. The three secret codes in order of appearance:\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. Blue: not mentioned\n\n3. Elena discovered the old mansion had three locked doors she'd never noticed before. Behind the red door, she found documents proving her grandfather's innocence, secured by code QZ-7419\u2014his birthday reversed. The green door, opened with MK-2853, revealed a hidden staircase descending into darkness. At its bottom waited the gold door, requiring VX-9164. Each code had been passed through generations, embedded in family lore as nonsensical rhymes. When she finally entered the gold room, she found not treasure but letters\u2014decades of correspondence between her ancestors and a resistance network. The codes weren't locks but keys to truth her family had buried. She photographed everything, understanding now why her grandfather had always seemed haunted. The mansion's secrets were finally free, and with them, the weight she'd unknowingly inherited.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234738,
+    "prompt_ms": 60837.6,
+    "prompt_per_token_ms": 0.259,
+    "prompt_per_second": 3858.4,
+    "predicted_n": 234,
+    "predicted_ms": 2501.5,
+    "predicted_per_token_ms": 10.69,
+    "predicted_per_second": 93.5,
+    "draft_n": 182,
+    "draft_n_accepted": 112
+  }
+}

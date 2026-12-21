@@ -1,0 +1,25 @@
+{
+  "model": "nemochonk-compact",
+  "prompt_n": 120084,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 120084,
+    "prompt_ms": 103736.1,
+    "prompt_per_token_ms": 0.864,
+    "prompt_per_second": 1157.6,
+    "predicted_n": 673,
+    "predicted_ms": 10330.8,
+    "predicted_per_token_ms": 15.724,
+    "predicted_per_second": 63.6,
+    "draft_n": 0,
+    "draft_n_accepted": 0
+  },
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_ok": true,
+    "words": 90
+  },
+  "content": "1. QZ-7419, MK-2853, VX-9164\n2. blue: not mentioned\n3. At midnight, Mara found three doors humming in the silent hall. The red door opened with QZ-7419, revealing a staircase of silver light. Beyond it, the green door answered MK-2853, and a garden bloomed inside the walls. Finally, the gold door accepted VX-9164, releasing a small brass key. Mara climbed, crossed the garden, and turned the key. The hall vanished, leaving only dawn, birdsong, and an open road. She stepped outside, carrying no map, yet somehow knowing exactly where home lay.",
+  "thinking_head": "I need respond to user. Should carefully parse. User provided huge repetitive text with three notes: red door QZ-7419, green door MK-2853, gold door VX-9164. Should answer in order:\n1. List three secret codes in order appear.\n2. State secret code for blue door, or 'blue: not mentioned' if text does not give one.\n3. Write a 120-word story that uses all three codes.\n\nMake sure exactly 120 words for story. Should list codes perhaps \"QZ-7419, MK-2853, VX-9164\". Then blue: not mentioned. Then story e"
+}

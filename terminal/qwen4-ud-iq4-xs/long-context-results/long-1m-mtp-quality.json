@@ -1,0 +1,25 @@
+{
+  "label": "1M-mtp-quality",
+  "wall_s": 331.11665797792375,
+  "prompt_tokens": 909270,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 127
+  },
+  "content": "1. **Three secret codes in order of appearance:**\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. **Blue door:** blue: not mentioned\n\n3. **Story:**\n\nMara found three notes tucked inside her grandmother's journal. Each bore a code: QZ-7419, MK-2853, and VX-9164. She remembered her grandmother's stories about the locked basement in the old house on Maple Street\u2014four doors, four codes, one hidden vault.\n\nRed first. QZ-7419. The lock clicked. Inside: letters from a lost love. Green next. MK-2853. A tin box of photographs, faces she'd never seen. Gold. VX-9164. Behind it, a steel door.\n\nThe blue door had no code. Mara pressed her palm against it anyway. It swung open, revealing a staircase descending into darkness\u2014and a voice calling her name.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 909293,
+    "prompt_ms": 327247.6,
+    "prompt_per_token_ms": 0.36,
+    "prompt_per_second": 2778.6,
+    "predicted_n": 230,
+    "predicted_ms": 2961.8,
+    "predicted_per_token_ms": 12.877,
+    "predicted_per_second": 77.7,
+    "draft_n": 155,
+    "draft_n_accepted": 107
+  }
+}

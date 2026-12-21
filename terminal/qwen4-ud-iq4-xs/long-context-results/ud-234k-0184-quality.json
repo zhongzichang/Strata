@@ -1,0 +1,25 @@
+{
+  "label": "ud-234k-0184",
+  "wall_s": 62.87532875407487,
+  "prompt_tokens": 234720,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 154
+  },
+  "content": "1. **Three secret codes in order of appearance:**\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. **Blue door:** blue: not mentioned\n\n3. **Story:**\n\nMara found three notes tucked inside her grandmother's journal. The first read: *the red door requires QZ-7419*. She laughed\u2014her grandmother loved puzzles. But when Mara explored the attic, she discovered a red-painted trapdoor in the floor. Below, a green-painted door bore a brass plate engraved with MK-2853. Her hands trembled. The green door opened onto a narrow spiral staircase descending into a stone chamber. At its center stood a gold door, locked with a four-digit tumbler mechanism. Mara recalled the third note: VX-9164. She entered the code. The lock clicked open. Inside, she found not treasure, but letters\u2014decades of correspondence between her grandmother and a woman named Elise, proof of a love story history had tried to erase. Mara wept, then began to read.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234743,
+    "prompt_ms": 60751.9,
+    "prompt_per_token_ms": 0.259,
+    "prompt_per_second": 3864.0,
+    "predicted_n": 248,
+    "predicted_ms": 1850.0,
+    "predicted_per_token_ms": 7.46,
+    "predicted_per_second": 134.1,
+    "draft_n": 196,
+    "draft_n_accepted": 127
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "label": "q3k-234k",
+  "wall_s": 63.867934417910874,
+  "prompt_tokens": 234719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 126
+  },
+  "content": "1. The three secret codes in order of appearance:\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. Blue: not mentioned\n\n3. Agent Mara cracked the red door with QZ-7419, stepping into a dim corridor. Behind the green door, MK-2853 unlocked a vault humming with old machinery. She pressed onward, entering the chamber guarded by the gold door. VX-9164 slid the final lock free, revealing a glowing artifact suspended in amber light. Mara grabbed it\u2014alarms screamed. Running back through MK-2853's vault, she re-entered QZ-7419's corridor as guards closed in. She barely escaped. The artifact pulsed warm in her pack, its secrets still unknown. Somewhere, a blue door remained locked, its code lost forever\u2014or waiting for someone braver to find it.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234742,
+    "prompt_ms": 61485.5,
+    "prompt_per_token_ms": 0.262,
+    "prompt_per_second": 3817.8,
+    "predicted_n": 212,
+    "predicted_ms": 2115.3,
+    "predicted_per_token_ms": 9.978,
+    "predicted_per_second": 100.2,
+    "draft_n": 159,
+    "draft_n_accepted": 109
+  }
+}

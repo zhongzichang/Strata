@@ -1,0 +1,25 @@
+{
+  "model": "nemochonk-compact",
+  "prompt_n": 1019421,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 1019421,
+    "prompt_ms": 2832784.2,
+    "prompt_per_token_ms": 2.779,
+    "prompt_per_second": 359.9,
+    "predicted_n": 661,
+    "predicted_ms": 21846.8,
+    "predicted_per_token_ms": 33.819,
+    "predicted_per_second": 29.6,
+    "draft_n": 0,
+    "draft_n_accepted": 0
+  },
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_ok": true,
+    "words": 83
+  },
+  "content": "1. QZ-7419, MK-2853, VX-9164\n2. blue: not mentioned\n3. At midnight, Mara found three doors beneath the old library. She opened the red door with QZ-7419 and discovered a map. The green door, opened with MK-2853, revealed a lantern. Finally, the gold door, opened with VX-9164, hid a key. Mara followed the map, lit the lantern, and unlocked the hidden room. Inside, she found her missing brother, safe and smiling. Together, they left the library, carrying the key and map into the dawn.",
+  "thinking_head": "I need respond to user. Should carefully parse. User provided huge repetitive text with three notes: red door QZ-7419, green door MK-2853, gold door VX-9164. Should answer in order:\n1. List three secret codes in order appear.\n2. State secret code for blue door, or 'blue: not mentioned' if text does not give one.\n3. Write a 120-word story that uses all three codes.\n\nMake sure exactly 120 words for story. Should list codes perhaps \"QZ-7419, MK-2853, VX-9164\". Then blue not mentioned. Then story ex"
+}

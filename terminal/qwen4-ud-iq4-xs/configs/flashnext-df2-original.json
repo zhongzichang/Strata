@@ -1,0 +1,48 @@
+{
+ "exe": "/mnt/lm/projs/Niko1221/Strata/terminal/engine/strata",
+ "args": [
+  "--pack",
+  "/home/zzc/projs/Niko1221/Strata-data/packs/unsloth-ud-q4_k_xl",
+  "--native",
+  "/home/zzc/projs/Niko1221/Strata-data/models/unsloth-UD-Q4_K_XL/Qwen3.8-Flash-Next-UD-Q4_K_XL-00001-of-00004.gguf",
+  "--expert-profile",
+  "/mnt/lm/projs/Niko1221/Strata/terminal/data/expert-profile.bin",
+  "--expert-cache",
+  "auto",
+  "--prefill",
+  "auto",
+  "--mtp",
+  "/home/zzc/projs/Niko1221/Strata-data/mtp/rt",
+  "--max-context",
+  "262144",
+  "--kv",
+  "int8",
+  "--ple-io",
+  "ram",
+  "--kv-resident",
+  "32768",
+  "--vram-reserve-mib",
+  "700"
+ ],
+ "cwd": "/mnt/lm/projs/Niko1221/Strata/terminal",
+ "tokenizer": "/home/zzc/projs/Niko1221/Strata-data/packs/unsloth-ud-q4_k_xl/tokenizer",
+ "model_name": "qwen3.8-flash-next-unsloth-ud-q4_k_xl",
+ "log": "/mnt/lm/projs/Niko1221/Strata/terminal/strata-flashnext-df2-original.log",
+ "lib_dirs": [
+  "/opt/rocm/lib"
+ ],
+ "port": 8081,
+ "env": {
+  "STRATA_ROUTE_TAIL_SKIP": "0",
+  "STRATA_HIPBLASLT_TUNING": "/mnt/lm/projs/Niko1221/Strata/terminal/tools/hip/gfx1100-hipblaslt-100401.txt"
+ },
+ "backend": "hip",
+ "api_key": "",
+ "drafting": "dflash2",
+ "draft_model": "/home/zzc/projs/Niko1221/Strata-data/dflash2/qwen3.8-flash-next-dflash2.q8.pack",
+ "dflash2": {
+  "pack": "/home/zzc/projs/Niko1221/Strata-data/dflash2/qwen3.8-flash-next-dflash2.q8.pack",
+  "family": "qwen3.8-flash-next",
+  "tap": "output"
+ }
+}

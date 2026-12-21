@@ -1,0 +1,19 @@
+{
+  "label": "parallel8-server-n1",
+  "n": 1,
+  "batch_wall": 2.0243242108263075,
+  "total_pred": 128,
+  "aggregate": 63.23097817802207,
+  "results": [
+    {
+      "i": 0,
+      "wall": 2.0236627110280097,
+      "predicted_n": 128,
+      "prompt_n": 40,
+      "predicted_per_second": 79.8,
+      "draft_n": 64,
+      "draft_n_accepted": 40,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting 147 steps by h"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "label": "parallel8-server-n4",
+  "n": 4,
+  "batch_wall": 3.851270418148488,
+  "total_pred": 512,
+  "aggregate": 132.94314457569195,
+  "results": [
+    {
+      "i": 0,
+      "wall": 3.850388517137617,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 38.2,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper0 climbed the spiral stairs every evening at dusk, counting 127 steps by h"
+    },
+    {
+      "i": 1,
+      "wall": 3.744835138320923,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 35.2,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper1 climbed the spiral stairs each night, counting steps the way other men c"
+    },
+    {
+      "i": 2,
+      "wall": 3.817642915993929,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 36.9,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper2 climbed the spiral stairs each night, counting steps like prayers\u2014ninety"
+    },
+    {
+      "i": 3,
+      "wall": 3.7827023663558066,
+      "predicted_n": 128,
+      "prompt_n": 5,
+      "predicted_per_second": 36.1,
+      "draft_n": 0,
+      "draft_n_accepted": 0,
+      "content": "Keeper3 had polished the lens every night for forty years, though the coast guar"
+    }
+  ]
+}

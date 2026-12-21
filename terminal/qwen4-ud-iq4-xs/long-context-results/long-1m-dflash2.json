@@ -1,0 +1,19 @@
+{
+  "label": "1M-dflash2",
+  "wall_s": 320.1973259667866,
+  "prompt_tokens": 909126,
+  "content": "OK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 909156,
+    "prompt_ms": 319214.3,
+    "prompt_per_token_ms": 0.351,
+    "prompt_per_second": 2848.1,
+    "predicted_n": 2,
+    "predicted_ms": 51.5,
+    "predicted_per_token_ms": 25.75,
+    "predicted_per_second": 38.8,
+    "draft_n": 2,
+    "draft_n_accepted": 0
+  }
+}

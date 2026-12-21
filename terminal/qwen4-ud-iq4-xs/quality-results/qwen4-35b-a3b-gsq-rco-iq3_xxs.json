@@ -1,0 +1,67 @@
+{
+  "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+  "passed": 6,
+  "total": 6,
+  "rows": [
+    {
+      "task": "code_lru",
+      "ok": true,
+      "wall_s": 4.4,
+      "decode_n": 294,
+      "decode_tps": 165.8,
+      "drafts": "211/181",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python from collections import OrderedDict   class LRUCache:     def __init__(self, capacity: int):         self.capacity = capacity         self.cache = Ord"
+    },
+    {
+      "task": "code_minwindow",
+      "ok": true,
+      "wall_s": 3.4,
+      "decode_n": 455,
+      "decode_tps": 164.2,
+      "drafts": "330/279",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python def min_window_substring(s: str, t: str) -> str:     from collections import Counter      if not s or not t or len(t) > len(s):         return \"\"     "
+    },
+    {
+      "task": "code_minstack",
+      "ok": true,
+      "wall_s": 2.3,
+      "decode_n": 297,
+      "decode_tps": 168.0,
+      "drafts": "205/183",
+      "detail": "ALL_TESTS_PASS",
+      "answer_head": "```python class MinStack:     def __init__(self):         self._stack = []         self._min_stack = []      def push(self, val):         self._stack.append(val"
+    },
+    {
+      "task": "sql_queries",
+      "ok": true,
+      "wall_s": 1.8,
+      "decode_n": 159,
+      "decode_tps": 177.1,
+      "drafts": "110/103",
+      "detail": "Q1=ok Q2=ok Q3=ok",
+      "answer_head": "```sql -- Q1 SELECT c.name, SUM(o.amount) AS total_amount FROM customers c JOIN orders o ON o.customer_id = c.id GROUP BY c.id, c.name HAVING COUNT(o.id) >= 2 O"
+    },
+    {
+      "task": "math_exact",
+      "ok": true,
+      "wall_s": 2.3,
+      "decode_n": 318,
+      "decode_tps": 178.7,
+      "drafts": "222/204",
+      "detail": "got 401, want 401",
+      "answer_head": "I need to find integers from 1 to 1000 that are divisible by 3 or 5 but NOT divisible by 15.  **Step 1: Count numbers divisible by 3 or 5**  Using inclusion-exc"
+    },
+    {
+      "task": "schedule_json",
+      "ok": true,
+      "wall_s": 0.8,
+      "decode_n": 24,
+      "decode_tps": 173.3,
+      "drafts": "16/15",
+      "detail": "order=['C', 'A', 'B', 'D', 'E'] checks=[True, True, True, True, True]",
+      "answer_head": "```json {\"order\": [\"C\", \"A\", \"B\", \"D\", \"E\"]} ```"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "label": "gsq-iq3s-234719",
+  "wall_s": 62.95237865485251,
+  "prompt_tokens": 234719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 173
+  },
+  "content": "### 1. The three secret codes in order of appearance:\n1. **QZ-7419** (Red door)\n2. **MK-2853** (Green door)\n3. **VX-9164** (Gold door)\n\n### 2. Secret code for the blue door:\nblue: not mentioned\n\n### 3. Story using all three codes:\n\nElara found the old journal in the dusty attic, its pages filled with cryptic notes about three mysterious doors hidden throughout the mansion. The first was the red door, which she discovered behind a tattered curtain. Remembering the code QZ-7419 from the margin note, she entered it into the antique lock, and the door creaked open to reveal a spiral staircase descending into darkness.\n\nAt the bottom, she found the green door. The code MK-2853 unlocked it easily, revealing a lush underground garden where exotic plants thrived under artificial light. Deep within the garden, she spotted the final gold door. Using VX-9164, she opened it to find a treasure room filled with ancient artifacts. Each door had led her deeper into the estate's hidden secrets, proving that knowledge truly was the key that unlocked every mystery.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234742,
+    "prompt_ms": 60083.1,
+    "prompt_per_token_ms": 0.256,
+    "prompt_per_second": 3907.0,
+    "predicted_n": 268,
+    "predicted_ms": 2593.6,
+    "predicted_per_token_ms": 9.678,
+    "predicted_per_second": 103.3,
+    "draft_n": 219,
+    "draft_n_accepted": 145
+  }
+}

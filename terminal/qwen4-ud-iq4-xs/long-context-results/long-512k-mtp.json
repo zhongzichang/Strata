@@ -1,0 +1,19 @@
+{
+  "label": "512K-mtp",
+  "wall_s": 128.27560907183215,
+  "prompt_tokens": 454577,
+  "content": "OK",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 454607,
+    "prompt_ms": 127758.3,
+    "prompt_per_token_ms": 0.281,
+    "prompt_per_second": 3558.3,
+    "predicted_n": 2,
+    "predicted_ms": 45.8,
+    "predicted_per_token_ms": 22.9,
+    "predicted_per_second": 43.7,
+    "draft_n": 1,
+    "draft_n_accepted": 0
+  }
+}

@@ -1,0 +1,368 @@
+{
+  "suite": "humaneval",
+  "model": "qwen4-35b-a3b-gsq-rco-iq3_xxs",
+  "passed": 17,
+  "total": 40,
+  "rows": [
+    {
+      "task": "HumanEval/0",
+      "ok": false,
+      "wall_s": 1.7,
+      "decode_n": 173,
+      "drafts": "134/128",
+      "sha": "a1e1a733cc261941",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpx21s8fo_.py\", line 33, in <module>\n    check(has_close_elements)\n  File \"/tmp/tmpx21s8fo_.py\", line 24, in check\n    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2], 0.3) == True\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAsse"
+    },
+    {
+      "task": "HumanEval/1",
+      "ok": false,
+      "wall_s": 1.7,
+      "decode_n": 218,
+      "drafts": "164/158",
+      "sha": "94dd7d78be8f1629",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpa_o2fx0q.py\", line 35, in <module>\n    check(separate_paren_groups)\n  File \"/tmp/tmpa_o2fx0q.py\", line 24, in check\n    assert candidate('(()()) ((())) () ((())()())') == [\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/2",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 96,
+      "drafts": "76/73",
+      "sha": "d9337729c6aded4c",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/3",
+      "ok": false,
+      "wall_s": 1.4,
+      "decode_n": 157,
+      "drafts": "122/118",
+      "sha": "6a4eae059484f334",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpm0w5eo8e.py\", line 32, in <module>\n    check(below_zero)\n  File \"/tmp/tmpm0w5eo8e.py\", line 25, in check\n    assert candidate([]) == False\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/4",
+      "ok": false,
+      "wall_s": 1.3,
+      "decode_n": 151,
+      "drafts": "115/114",
+      "sha": "d88c776dcdb44c14",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpkk9ii7b3.py\", line 30, in <module>\n    check(mean_absolute_deviation)\n  File \"/tmp/tmpkk9ii7b3.py\", line 25, in check\n    assert abs(candidate([1.0, 2.0, 3.0]) - 2.0/3.0) < 1e-6\n               ~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~\nTypeError: unsuppor"
+    },
+    {
+      "task": "HumanEval/5",
+      "ok": false,
+      "wall_s": 1.3,
+      "decode_n": 138,
+      "drafts": "110/100",
+      "sha": "d7326c291fa24c62",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp0zbomq2p.py\", line 27, in <module>\n    check(intersperse)\n  File \"/tmp/tmp0zbomq2p.py\", line 23, in check\n    assert candidate([], 7) == []\n           ^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/6",
+      "ok": false,
+      "wall_s": 1.7,
+      "decode_n": 208,
+      "drafts": "154/149",
+      "sha": "a03c904b471b20ef",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmppqx4z0b5.py\", line 28, in <module>\n    check(parse_nested_parens)\n  File \"/tmp/tmppqx4z0b5.py\", line 24, in check\n    assert candidate('(()()) ((())) () ((())()())') == [2, 3, 1, 3]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "task": "HumanEval/7",
+      "ok": false,
+      "wall_s": 1.1,
+      "decode_n": 112,
+      "drafts": "88/85",
+      "sha": "c5cdf9b7531a6e47",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpdewnhfl3.py\", line 28, in <module>\n    check(filter_by_substring)\n  File \"/tmp/tmpdewnhfl3.py\", line 23, in check\n    assert candidate([], 'john') == []\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/8",
+      "ok": false,
+      "wall_s": 1.4,
+      "decode_n": 155,
+      "drafts": "120/116",
+      "sha": "d2abb7058bf36126",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpn9899223.py\", line 30, in <module>\n    check(sum_product)\n  File \"/tmp/tmpn9899223.py\", line 24, in check\n    assert candidate([]) == (0, 1)\n           ^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/9",
+      "ok": false,
+      "wall_s": 1.4,
+      "decode_n": 150,
+      "drafts": "117/109",
+      "sha": "ff249d249e8f19f6",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp_zg1eue1.py\", line 27, in <module>\n    check(rolling_max)\n  File \"/tmp/tmp_zg1eue1.py\", line 22, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/10",
+      "ok": false,
+      "wall_s": 1.7,
+      "decode_n": 207,
+      "drafts": "164/152",
+      "sha": "dc469ac1c9b4107d",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp0ta3b613.py\", line 40, in <module>\n    check(make_palindrome)\n  File \"/tmp/tmp0ta3b613.py\", line 34, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/11",
+      "ok": false,
+      "wall_s": 1.2,
+      "decode_n": 110,
+      "drafts": "85/81",
+      "sha": "f31bb3dfb1785823",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp7ocpfc83.py\", line 26, in <module>\n    check(string_xor)\n  File \"/tmp/tmp7ocpfc83.py\", line 22, in check\n    assert candidate('111000', '101010') == '010010'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/12",
+      "ok": false,
+      "wall_s": 1.4,
+      "decode_n": 156,
+      "drafts": "118/116",
+      "sha": "272472e496ebf389",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp2equ05h7.py\", line 30, in <module>\n    check(longest)\n  File \"/tmp/tmp2equ05h7.py\", line 27, in check\n    assert candidate(['x', 'y', 'z']) == 'x'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/13",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 95,
+      "drafts": "74/70",
+      "sha": "a8cb9d1c0bc4c45a",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/14",
+      "ok": false,
+      "wall_s": 1.0,
+      "decode_n": 84,
+      "drafts": "64/61",
+      "sha": "db9f8e8755ff86f8",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpqqp3tdvi.py\", line 25, in <module>\n    check(all_prefixes)\n  File \"/tmp/tmpqqp3tdvi.py\", line 21, in check\n    assert candidate('') == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/15",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 92,
+      "drafts": "72/68",
+      "sha": "bcc39eaea1cfc9ac",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/16",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 81,
+      "drafts": "64/61",
+      "sha": "9f726030396077cd",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/17",
+      "ok": false,
+      "wall_s": 1.8,
+      "decode_n": 218,
+      "drafts": "174/163",
+      "sha": "89b328f7d0994f5a",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp_6ppckg0.py\", line 35, in <module>\n    check(parse_music)\n  File \"/tmp/tmp_6ppckg0.py\", line 29, in check\n    assert candidate('') == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/18",
+      "ok": true,
+      "wall_s": 1.5,
+      "decode_n": 150,
+      "drafts": "114/108",
+      "sha": "98655e252541b516",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/19",
+      "ok": false,
+      "wall_s": 1.8,
+      "decode_n": 228,
+      "drafts": "166/162",
+      "sha": "f2322682cd54cf77",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpdurl5meg.py\", line 29, in <module>\n    check(sort_numbers)\n  File \"/tmp/tmpdurl5meg.py\", line 23, in check\n    assert candidate('') == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/20",
+      "ok": false,
+      "wall_s": 2.0,
+      "decode_n": 268,
+      "drafts": "202/196",
+      "sha": "8815305bde070a5e",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp2d8qcnwk.py\", line 31, in <module>\n    check(find_closest_elements)\n  File \"/tmp/tmp2d8qcnwk.py\", line 24, in check\n    assert candidate([1.0, 2.0, 3.9, 4.0, 5.0, 2.2]) == (3.9, 4.0)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+    },
+    {
+      "task": "HumanEval/21",
+      "ok": false,
+      "wall_s": 1.5,
+      "decode_n": 167,
+      "drafts": "128/125",
+      "sha": "d3a8bb89675c38bd",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpcjc_1h04.py\", line 28, in <module>\n    check(rescale_to_unit)\n  File \"/tmp/tmpcjc_1h04.py\", line 22, in check\n    assert candidate([2.0, 49.9]) == [0.0, 1.0]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/22",
+      "ok": false,
+      "wall_s": 1.2,
+      "decode_n": 119,
+      "drafts": "90/90",
+      "sha": "6f15a01615688056",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpd72d95v0.py\", line 27, in <module>\n    check(filter_integers)\n  File \"/tmp/tmpd72d95v0.py\", line 23, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/23",
+      "ok": true,
+      "wall_s": 0.8,
+      "decode_n": 53,
+      "drafts": "40/39",
+      "sha": "d4da8209ed4da3bd",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/24",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 91,
+      "drafts": "68/65",
+      "sha": "50d604f498d69552",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/25",
+      "ok": false,
+      "wall_s": 1.7,
+      "decode_n": 202,
+      "drafts": "152/150",
+      "sha": "c9bd8c6deaaeee6e",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmps_jb9fd8.py\", line 36, in <module>\n    check(factorize)\n  File \"/tmp/tmps_jb9fd8.py\", line 27, in check\n    assert candidate(2) == [2]\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/26",
+      "ok": false,
+      "wall_s": 1.3,
+      "decode_n": 134,
+      "drafts": "100/98",
+      "sha": "7c18a2df3f1bc051",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmp65t2twp7.py\", line 26, in <module>\n    check(remove_duplicates)\n  File \"/tmp/tmp65t2twp7.py\", line 22, in check\n    assert candidate([]) == []\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/27",
+      "ok": true,
+      "wall_s": 0.9,
+      "decode_n": 58,
+      "drafts": "44/43",
+      "sha": "14450aede34d5abf",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/28",
+      "ok": false,
+      "wall_s": 1.0,
+      "decode_n": 70,
+      "drafts": "56/52",
+      "sha": "b4ced1017c7f4529",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpsl12_3hh.py\", line 27, in <module>\n    check(concatenate)\n  File \"/tmp/tmpsl12_3hh.py\", line 23, in check\n    assert candidate([]) == ''\n           ^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/29",
+      "ok": false,
+      "wall_s": 1.2,
+      "decode_n": 107,
+      "drafts": "84/81",
+      "sha": "4b0b13c1ed099ef1",
+      "detail": "Traceback (most recent call last):\n  File \"/tmp/tmpebzcgp67.py\", line 26, in <module>\n    check(filter_by_prefix)\n  File \"/tmp/tmpebzcgp67.py\", line 23, in check\n    assert candidate([], 'john') == []\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError\n"
+    },
+    {
+      "task": "HumanEval/30",
+      "ok": true,
+      "wall_s": 1.4,
+      "decode_n": 139,
+      "drafts": "108/104",
+      "sha": "db014f724029b71e",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/31",
+      "ok": true,
+      "wall_s": 1.7,
+      "decode_n": 193,
+      "drafts": "146/137",
+      "sha": "192f3c510e2ce900",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/32",
+      "ok": false,
+      "wall_s": 2.5,
+      "decode_n": 363,
+      "drafts": "285/271",
+      "sha": "d6796823ef14027d",
+      "detail": "tkm3m0c.py\", line 49, in <module>\n    check(find_zero)\n  File \"/tmp/tmpttkm3m0c.py\", line 46, in check\n    assert math.fabs(poly(coeffs, solution)) < 1e-4\n                     ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/tmpttkm3m0c.py\", line 9, in poly\n    return sum([coeff * math.pow(x, i) for i, coeff in "
+    },
+    {
+      "task": "HumanEval/33",
+      "ok": true,
+      "wall_s": 1.8,
+      "decode_n": 233,
+      "drafts": "182/171",
+      "sha": "5bbf3a884accfd66",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/34",
+      "ok": true,
+      "wall_s": 1.1,
+      "decode_n": 87,
+      "drafts": "72/64",
+      "sha": "3b64bd4ab02ecde3",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/35",
+      "ok": true,
+      "wall_s": 1.3,
+      "decode_n": 122,
+      "drafts": "92/90",
+      "sha": "27da07a7d0e4e924",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/36",
+      "ok": true,
+      "wall_s": 1.4,
+      "decode_n": 139,
+      "drafts": "106/101",
+      "sha": "7e0cdbc51ce6bb6a",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/37",
+      "ok": true,
+      "wall_s": 1.6,
+      "decode_n": 190,
+      "drafts": "146/140",
+      "sha": "210aaad22f27532b",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/38",
+      "ok": true,
+      "wall_s": 1.4,
+      "decode_n": 144,
+      "drafts": "112/109",
+      "sha": "1c54f4311290806e",
+      "detail": ""
+    },
+    {
+      "task": "HumanEval/39",
+      "ok": true,
+      "wall_s": 2.0,
+      "decode_n": 249,
+      "drafts": "186/173",
+      "sha": "b373caf0eba33ba3",
+      "detail": ""
+    }
+  ]
+}
