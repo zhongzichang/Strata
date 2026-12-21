@@ -2518,7 +2518,7 @@ def apply(cfg: dict[str, Any], *, klass: str = "other", data_dir: str | Path | N
           backend: str | None = None, archs: Any = None, vram_mib: float | None = None, split: bool = False, slots: int = 0,
           engine: str | os.PathLike[str] | None = None, stages: int = 1) -> Decision:
     """Put the config's ``"drafting"`` choice on its engine arguments (in place): ONE drafter's options and none of the other's. DFlash2: no ``--mtp``, no MTP option,
-    ``--draft dflash2 --draft-model <pack> --draft-fallback none --mtp-draft-vocab <file> --spec W --draft-conf C`` (W = window_for: 8 on Strix Halo and on cc 12.0 with >= 48 GB, else 6); the person's own ``--spec`` or ``--draft-conf``
+    ``--draft dflash2 --draft-model <pack> --draft-fallback none --mtp-draft-vocab <file> --spec W --draft-conf C`` (W = window_for: 8 on Strix Halo and on cc 12.0 with >= 48 GB, else 6); the person's own ``--spec``, ``--draft-conf`` or ``--draft-cap``
     in ``user_args`` stays, as does an explicit ``--draft-model`` path. C is 0.35 where the card holds most experts and higher where fewer slots fit (conf_for_slots): from the person's own ``--expert-cache N``,
     else from ``vram_mib``, the memory of the one card (None: several cards, a shared-memory chip, unknown: 0.35). MTP: the arguments without any DFlash2 option.
     ``off``: neither (the draft layer's own switch, ``"mtp": false``). ``slots`` says that this start serves several requests at
@@ -2530,7 +2530,7 @@ def apply(cfg: dict[str, Any], *, klass: str = "other", data_dir: str | Path | N
     checked by custom_pack_ok (whole, unchanged) instead of against the pinned bytes. ``"dflash2": {"tap": "block-input"}`` (or ``"draft_tap"``) adds
     ``--draft-tap block-input``: the pack reads the next layer's input after its hyper-connection mix and norm (a Qwen4-style checkpoint), not the layer
     output the pinned packs read. Nothing else about the start changes: the window, the confidence and the vocabulary keep their usual rules (a ``--spec`` /
-    ``--draft-conf`` / ``--mtp-draft-vocab`` in ``user_args`` stays the person's own).
+    ``--draft-conf`` / ``--draft-cap`` / ``--mtp-draft-vocab`` in ``user_args`` stays the person's own).
     `engine` is the engine program that will start (None: not known, the usual flags): an engine that only takes `--mtp DIR` for the vocabulary gets that
     (still without the MTP layer), and an engine without `--draft-fallback` gets no DFlash2 flag at all (the MTP, said in one line)."""
     args = [str(a) for a in cfg.get("args") or []]
@@ -2700,6 +2700,7 @@ def apply(cfg: dict[str, Any], *, klass: str = "other", data_dir: str | Path | N
         decision.vocab = vocab_line
         flags = list(engine_flags(pack, vocab, form, tap=tap, engine=engine))
         kept_conf = _flag_value(mine, "--draft-conf")
+        kept_cap = _flag_value(mine, "--draft-cap")
         tuned_conf = tuned_conf_for(backend, name) if Path(pack) == tuned_path(data_dir, tuned_variant(backend, name)) and not fallback_tuned else None     # Metal: the conf the tuned pack was measured with; CUDA / HIP: None, the backend's own conf stays
         held = slots_of(base, vram_mib)
         tuned_here = Path(pack) == tuned_path(data_dir, tuned_variant(backend, name)) and not fallback_tuned
@@ -2716,6 +2717,8 @@ def apply(cfg: dict[str, Any], *, klass: str = "other", data_dir: str | Path | N
             # #11127: apply the user's --spec pin even when base has no --spec (or a stale one).
             base = _without_flag(base, "--spec")
             flags[flags.index("--spec") + 1] = kept_spec
+        if kept_cap is not None:
+            flags += ["--draft-cap", kept_cap]               # a --draft-cap the person set by hand (user_args) stays
         cfg["args"] = base + flags
     return decision
 

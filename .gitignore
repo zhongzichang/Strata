@@ -127,3 +127,9 @@ node_modules/
 
 # scratch folder of local audit scripts (never committed)
 _tmp_audit/
+
+# Claude Code local settings (permissions are personal)
+.claude/settings.local.json
+
+# local runtime state of the Qwen4 server (pids, ready marks, the API key copy)
+terminal/qwen4-ud-iq4-xs/run/

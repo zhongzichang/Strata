@@ -58,6 +58,15 @@ class HandEditsInArgs(unittest.TestCase):
         self.assertEqual(self.value(args, "--spec"), "8")
         self.assertEqual(self.value(args, "--draft-conf"), "0.30")
 
+    def test_a_hand_edit_of_draft_cap_in_args_is_kept(self):
+        cfg = self.edited()
+        cfg["args"] = [*cfg["args"], "--draft-cap", "6"]
+        self.assertEqual(self.value(self.serve_args(cfg), "--draft-cap"), "6")
+
+    def test_a_user_args_draft_cap_is_kept(self):
+        args = self.serve_args(self.edited(user_args=["--draft-cap", "6"]))
+        self.assertEqual(self.value(args, "--draft-cap"), "6")
+
     def test_the_same_edit_in_user_args_gives_the_same_arguments(self):
         by_hand = self.serve_args(self.edited())
         stored = self.serve_args({**self.edited(), "args": list(self.args), "user_args": ["--spec", "8", "--draft-conf", "0.30"]})
@@ -68,6 +77,7 @@ class HandEditsInArgs(unittest.TestCase):
         args = self.serve_args({"model_name": GYRO, "args": list(self.args), "args_written": list(self.args), "drafting": "dflash2"})
         self.assertNotEqual(self.value(args, "--draft-conf"), "0.30")
         self.assertNotEqual(self.value(args, "--spec"), "8")
+        self.assertNotIn("--draft-cap", args, "no hand edit: the card's own cap")
 
 
 if __name__ == "__main__":
