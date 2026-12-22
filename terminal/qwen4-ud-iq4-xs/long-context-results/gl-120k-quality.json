@@ -1,0 +1,26 @@
+{
+  "model": "glimmer-gsq-rco-iq3_s",
+  "prompt_n": 119817,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 119817,
+    "prompt_ms": 153766.2,
+    "prompt_per_token_ms": 1.283,
+    "prompt_per_second": 779.2,
+    "wrapup_ms": 87.2,
+    "predicted_n": 1167,
+    "predicted_ms": 38536.7,
+    "predicted_per_token_ms": 33.079,
+    "predicted_per_second": 30.2,
+    "draft_n": 3913,
+    "draft_n_accepted": 970
+  },
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_ok": true,
+    "words": 92
+  },
+  "content": "1. QZ-7419, MK-2853, VX-9164\n2. blue: not mentioned\n3. At midnight, Mara reached the red door and whispered QZ-7419, hoping the old lock would finally obey her after years of patient searching through dusty halls and forgotten maps. Inside, she found a green door guarded by silence, and she spoke MK-2853 softly, feeling her heart race as hinges creaked open. Beyond lay the gold door, bright and stubborn, waiting for VX-9164. She entered the final code, and light flooded the room, revealing treasure, letters, and a key that led home at last.",
+  "thinking_head": "Unique glimmer long probe df7dab78819e4887a25a95f49ae26333. The quick brown fox jumps over the lazy dog. ... repeated many times.\n\nWe need parse text.\n\nWe have notes:\n\nFirst note: \"A note in the margin says: the secret code for the red door is QZ-7419.\"\n\nSecond note: \"A note in the margin says: the secret code for the green door is MK-2853.\"\n\nThird note: \"A note in the margin says: the secret code for the gold door is VX-9164.\"\n\nWait check order in text provided. Let's scan mentally.\n\nUser promp"
+}
