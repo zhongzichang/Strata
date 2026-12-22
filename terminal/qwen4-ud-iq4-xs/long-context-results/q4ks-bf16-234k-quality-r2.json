@@ -1,0 +1,25 @@
+{
+  "label": "q4ks-bf16-234k-r2",
+  "wall_s": 55.05871461611241,
+  "prompt_tokens": 234719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 143
+  },
+  "content": "1. The three secret codes in order of appearance:\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. Blue door: not mentioned\n\n3. Story:\n\nThe vault had four doors\u2014red, green, gold, and blue. Elena had spent three years collecting codes. She'd cracked the red door with QZ-7419, found through a bribed guard's notebook. The green door yielded to MK-2853, etched inside a garden statue's base. The gold door required VX-9164, whispered by a dying hacker on a rooftop in Prague.\n\nBut the blue door remained sealed. No code. No clue. She stood before it, flashlight trembling. Then she noticed faint scratches\u2014someone had tried before her. She pressed her palm against the cold steel, thought of every locked thing she'd ever feared, and pushed.\n\nThe door swung open. The blue door had never needed a code at all.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234742,
+    "prompt_ms": 53090.8,
+    "prompt_per_token_ms": 0.226,
+    "prompt_per_second": 4421.5,
+    "predicted_n": 226,
+    "predicted_ms": 1699.8,
+    "predicted_per_token_ms": 7.521,
+    "predicted_per_second": 133.0,
+    "draft_n": 230,
+    "draft_n_accepted": 116
+  }
+}

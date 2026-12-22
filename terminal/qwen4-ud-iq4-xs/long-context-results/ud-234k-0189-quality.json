@@ -1,0 +1,25 @@
+{
+  "label": "ud-234k-0189",
+  "wall_s": 52.57981404475868,
+  "prompt_tokens": 234719,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 157
+  },
+  "content": "1. The three secret codes in order of appearance:\n- **QZ-7419** (red door)\n- **MK-2853** (green door)\n- **VX-9164** (gold door)\n\n2. blue: not mentioned\n\n3. **Story:**\n\nMara found three notes tucked into the old estate's walls. The first read: *the secret code for the red door is QZ-7419.* She tried it on the crimson panel in the hallway\u2014it clicked open, revealing a spiral staircase. At its base stood a green door. She recalled the second note: *MK-2853.* The lock yielded, and beyond it, a narrow passage led to a vault sealed by a golden surface. She entered the final code, *VX-9164*, and the gold door swung wide. Inside, she discovered a room lined with maps, journals, and a single photograph of her grandmother\u2014young, determined, standing where Mara now stood. The estate had been her grandmother's secret headquarters, and every door she'd opened was a chapter in a story Mara was only beginning to understand.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234742,
+    "prompt_ms": 50528.3,
+    "prompt_per_token_ms": 0.215,
+    "prompt_per_second": 4645.8,
+    "predicted_n": 247,
+    "predicted_ms": 1793.3,
+    "predicted_per_token_ms": 7.26,
+    "predicted_per_second": 137.7,
+    "draft_n": 232,
+    "draft_n_accepted": 129
+  }
+}

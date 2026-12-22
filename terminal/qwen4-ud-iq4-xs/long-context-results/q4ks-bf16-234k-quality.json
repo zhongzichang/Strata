@@ -1,0 +1,25 @@
+{
+  "label": "q4ks-bf16-234k",
+  "wall_s": 54.639083296991885,
+  "prompt_tokens": 234717,
+  "verdict": {
+    "codes_order_ok": true,
+    "blue_hallucinated": false,
+    "blue_not_mentioned_ok": true,
+    "answer_words": 165
+  },
+  "content": "1. The three secret codes in order of appearance:\n   - Red door: QZ-7419\n   - Green door: MK-2853\n   - Gold door: VX-9164\n\n2. Blue door: not mentioned\n\n3. Story:\n\nElena discovered three hidden doors in the abandoned mansion. The red door bore a note: QZ-7419. She entered and found a dusty laboratory filled with strange instruments. Behind a bookshelf, she discovered a green door marked MK-2853. Beyond it lay a garden that somehow thrived underground, its plants glowing with bioluminescent light. At the garden's center stood a gold door inscribed with VX-9164. When she entered, she found herself in a vast library containing every book ever written\u2014and many yet to be written. Each code unlocked not just a door, but a different reality. Elena realized she had become the keeper of these worlds, responsible for maintaining balance between them. She spent the rest of her life traveling between the laboratory, garden, and library, ensuring that knowledge, nature, and science remained in harmony across all dimensions.",
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 234740,
+    "prompt_ms": 52521.2,
+    "prompt_per_token_ms": 0.224,
+    "prompt_per_second": 4469.4,
+    "predicted_n": 245,
+    "predicted_ms": 1858.2,
+    "predicted_per_token_ms": 7.584,
+    "predicted_per_second": 131.8,
+    "draft_n": 216,
+    "draft_n_accepted": 128
+  }
+}
